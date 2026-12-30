@@ -1,4 +1,4 @@
-arelle-release==2.48.1
+arelle-release==2.49.0
 coverage==7.18.0
 lxml==6.2.1
 playwright==1.66.0
